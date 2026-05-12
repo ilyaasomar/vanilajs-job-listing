@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+  </head>
+  <body>
+    <div id="root" class="w-full bg-[#effafa] min-h-screen">
+      <!-- top part with the background -->
+      <div
+        class="w-full h-25"
+        style="
+          background-color: #5ba4a4;
+          background-image: url(&quot;./images/bg-header-desktop.svg&quot;);
+          background-repeat: no-repeat;
+          background-size: cover;
+        "
+      ></div>
+<!-- filter bar -->
+      <div
+        class="filter-bar hidden justify-between items-center bg-white rounded shadow px-6 py-4 mb-4 mt-[-2rem]"
+      >
+        <div class="filter-tags flex gap-2 flex-wrap"></div>
+        <button
+          class="clear-btn text-[#5ba4a4] font-bold text-sm hover:underline"
+        >
+          Clear
+        </button>
+      </div>
+
+      <div class="max-w-6xl mx-auto w-full">
+        <div id="jobs" class="jobs grid grid-cols-1 gap-3">
+          <!-- jobs will be here -->
+          <div
+            id="job-list"
+            class="job-list p-6 mt-6 flex justify-between items-center bg-white rounded shadow"
+          >
+            <div class="left-side flex items-center gap-4">
+              <!-- image -->
+              <img src="" alt="" class="w-20 h-20 object-cover rounded-full" />
+              <!-- titles -->
+              <div class="flex flex-col">
+                <p
+                  class="company text-[#5ba4a4] font-semibold text-sm flex items-center gap-2"
+                >
+                  <span
+                    class="isNew bg-[#5ba4a4] text-white text-xs font-bold px-2 py-1 rounded-full"
+                  ></span
+                  ><span
+                    class="isFeatured bg-[#2c3a3a] text-white text-xs font-bold px-2 py-1 rounded-full"
+                  ></span>
+                </p>
+                <h3 class="position text-lg font-bold"></h3>
+                <div class="flex gap-2 text-gray-500 text-sm">
+                  <span class="postedAt font-bold text-muted-foreground text-sm"
+                    >1 day ago</span
+                  >-<span
+                    class="contract font-bold text-muted-foreground text-sm"
+                    >Part Time</span
+                  >-
+                  <span class="location font-bold text-muted-foreground text-sm"
+                    >Remote</span
+                  >
+                </div>
+              </div>
+            </div>
+            <!-- tags -->
+            <div class="tags flex gap-2 mt-2">
+              <span
+                class="tagSpans bg-[#effafa] text-[#5ba4a4] text-xs font-bold px-2 py-1 rounded"
+              ></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="index.js"></script>
+  </body>
+</html>
